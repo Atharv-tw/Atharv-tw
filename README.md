@@ -1,5 +1,5 @@
 <h3 align="center">
-  <code>🌐 Full-Stack</code> &nbsp;·&nbsp; <code>🤖 AI Engineer</code> &nbsp;·&nbsp; <code>⚙️ Systems</code> &nbsp;·&nbsp; <code>🏗️ CTO @ Nexera</code>
+  <code>🧠 AI/ML Engineer</code> &nbsp;·&nbsp; <code>🛠️ Product Builder</code> &nbsp;·&nbsp; <code>🏗️ Founding CTO @ Nexera</code>
 </h3>
 
 <p align="center">
@@ -14,16 +14,17 @@
 
 ```yaml
 name:        Atharv Tiwari
-role:        Full-Stack Developer & AI Engineer
+role:        AI/ML Engineer & Product Builder
 located_in:  New Delhi, India
 studying:    B.Tech CSE @ GGSIPU  (2024 – 2028)
-now:         CTO @ Nexera
+now:
+  - Founding CTO @ Nexera  (3K+ daily users)
+  - Computational Intelligence Lead @ AAIRO, AI & Robotics Society of ADGIPS
 
 what_i_do:
-  - Ship production systems across healthtech, fintech, civic & edtech
-  - Build AI agents, RAG pipelines & AI-integrated products
-  - Design secure APIs & zero-knowledge encryption  (120+ APIs shipped)
-  
+  - Build ML systems end to end: data pipelines, models, evaluation, serving
+  - Train deep models on real-world data: satellites, network traffic
+  - Ship AI products: agents, RAG pipelines, LLM evaluation
 ```
 
 </details>
@@ -34,23 +35,23 @@ what_i_do:
 
 | Project | What it does | Stack |
 | ------- | ------------ | ----- |
-| **[`Nexera`](https://nexeraofficial.in)** | Product I lead as **CTO** — architecting the core web app: dashboards, content discovery & platform flows | `Next.js · React` |
-| **[`Onyx`](https://github.com/Atharv-tw/Onyx)** | AI-powered DAST platform — concurrent scanning engine (Subfinder/Nmap/Nuclei) + AI triage (Claude/Llama, 90%+ dedup) that auto-raises remediation **PRs**, cutting MTTR ~70% | `Python · FastAPI · AI` |
-| **[`Codeswipe`](https://codeswipe.app)** | Swipe-based developer collaboration platform — gesture-driven cards & animations, mobile-first `100+ pre-registers` | `React · Framer Motion` |
-| **[`HealthVault`](https://github.com/Atharv-tw/Health-Vault)** | Zero-knowledge encrypted health records — AES-256-GCM client-side, 30+ APIs, QR access control + AI patient summaries | `TypeScript` |
-| **[`AI Health Companion`](https://github.com/Atharv-tw/Health-companion)** | Safety-first health platform with 8 context-aware AI agents — RAG, strict guardrails, deterministic risk detection | `TypeScript · RAG` |
-| **[`Finstar`](https://github.com/Atharv-tw/FINSTAR)** | Gamified finance education for Gen-Z teens — 4 interactive game modules + AI-backed market simulation `100+ reviews` | `Dart · Firebase` |
+| **[`OKEANOS`](https://github.com/bugHunterYash/okeanos)** | Reconstructs ocean temperature at 15 depths (surface to 1,000 m) from satellite data alone, with **29% lower thermocline error** than climatology on a held-out year. 18 ms per full field on a 4 GB laptop GPU | `PyTorch · U-Net · FastAPI` |
+| **[`NetWM`](https://github.com/ArunmehtaBuild/NetWM)** | A world model for networks: learns how a network's state evolves and forecasts compromise risk five minutes ahead. **0.677 PR-AUC** on a held-out day vs 0.139 for the baseline | `PyTorch · Transformer · RSSM` |
+| **[`Onyx`](https://github.com/Atharv-tw/Onyx)** | AI-powered DAST platform: concurrent scanning engine (Subfinder/Nmap/Nuclei), LLM triage with **90%+ dedup accuracy**, and remediation raised as pull requests | `Python · FastAPI · Llama` |
+| **[`AI Health Companion`](https://github.com/Atharv-tw/Health-companion)** | Safety-first health platform with 8 context-aware AI agents: RAG, strict guardrails, deterministic risk detection | `Next.js · RAG · Agents` |
+
+<sub>Also built: <a href="https://codeswipe.app">Codeswipe</a> · <a href="https://github.com/Atharv-tw/Health-Vault">HealthVault</a> · <a href="https://github.com/Atharv-tw/FINSTAR">Finstar</a> · <a href="https://outreach.upgradeyourselfonline.com">Outreach</a> · <a href="https://github.com/Atharv-tw/CIVIC_SETU">Civic Setu</a> · more on the <a href="https://atharvportfolio-wheat.vercel.app">portfolio</a></sub>
 
 ---
 
 ### 💻 stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,tailwind,mongodb,postgres,firebase,supabase,dart,docker,git&perline=8" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,ts,js,react,nextjs,nodejs,fastapi,postgres,mongodb,redis,supabase,firebase,docker,git&perline=8" alt="tech stack" />
 </p>
 
 <p align="center">
-  <code>AI Agents</code> · <code>RAG</code> · <code>Vector DBs</code> · <code>Framer Motion</code> · <code>REST APIs</code> · <code>Zero-Knowledge Encryption</code>
+  <code>Deep Learning</code> · <code>World Models</code> · <code>XGBoost</code> · <code>NumPy · pandas</code> · <code>AI Agents</code> · <code>RAG</code> · <code>LLM Evals</code>
 </p>
 
 ---
