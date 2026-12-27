@@ -18,7 +18,7 @@ role:        AI/ML Engineer & Product Builder
 located_in:  New Delhi, India
 studying:    B.Tech CSE @ GGSIPU  (2024 – 2028)
 now:
-  - Founding CTO @ Nexera  (3K+ daily users)
+  - Founding Engineer @ Nexera  (3K+ daily users)
   - Computational Intelligence Lead @ AAIRO, AI & Robotics Society of ADGIPS
 
 what_i_do:
