@@ -1,5 +1,5 @@
 <h3 align="center">
-  <code>🧠 AI/ML Engineer</code> &nbsp;·&nbsp; <code>🛠️ Product Builder</code> &nbsp;·&nbsp; <code>🏗️ Founding CTO @ Nexera</code>
+  <code>🧠 AI/ML Engineer</code> &nbsp;·&nbsp; <code>🛠️ Product Builder</code> &nbsp;·&nbsp; <code>🏗️ Founding Engineer @ Nexera</code>
 </h3>
 
 <p align="center">
